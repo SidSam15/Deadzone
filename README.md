@@ -1,4 +1,4 @@
-# Privion
+# Deadzone
 
 Data privacy is more important now than ever before. But wait- your phone is listening to you along with every other IoT device you have. We needed to design a product in order to mitigate these breaches of privacy and confidentiality. Our product, Deadzone, allows us to protect privacy by using an algorithm to construct an anti-wave to the sound wave of someone talking: this ensures that you can be safe from your own devices. 
 
@@ -26,6 +26,6 @@ The voice gets scrambled, and it is hard to tell what the person is saying, and 
 
 We learned how to use CV and integrate sensors with virtualized hardware. We also learned how canceling out sound waves work.
 
-## What's next for Privion
+## What's next for Deadzone
    
-Privion is working towards creating physical devices and making it compatible with many different devices. We also plan integrating kmk coding for full functionality.
+Deadzone is working towards creating physical devices and making it compatible with many different devices. We also plan integrating kmk coding for full functionality.
